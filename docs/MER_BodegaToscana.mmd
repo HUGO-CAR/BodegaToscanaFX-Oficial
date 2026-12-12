@@ -1,0 +1,20 @@
+erDiagram
+    PROVEEDORES {
+        varchar_12 rut PK
+        varchar_100 razon_social
+        varchar_9 telefono
+    }
+    PALLETS {
+        char_18 sscc PK
+        varchar_12 rut_proveedor FK
+        enum tipo
+        varchar_80 marca
+        int anio_produccion
+        int cantidad_cajas
+        enum estado
+        varchar_50 cepa
+        varchar_20 tonalidad
+        decimal_4_1 grado_alcoholico
+        varchar_30 sabor
+    }
+    PROVEEDORES ||--o{ PALLETS : "abastece (1 a N)"
